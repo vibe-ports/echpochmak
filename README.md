@@ -25,3 +25,12 @@ The GTK 4 Linux preview includes commit history, staging, linked worktrees, and 
 ## Feedback
 
 For a bug report, include your operating system, CPU architecture, preview version, and steps to reproduce it. [Open a GitHub issue](https://github.com/vibe-ports/echpochmak/issues/new).
+
+## Publish a website update
+
+The production site uses Cloudflare Pages Direct Upload. GitHub Releases hosts the installers and checksums.
+
+1. Sign in to Wrangler with access to the `echpochmak` Pages project.
+2. Update the published site files in `docs/`.
+3. Run `wrangler pages deploy docs --project-name=echpochmak --branch=main` from the repository root.
+4. Check the pricing and download links at [echpochmak.dev](https://echpochmak.dev/).
