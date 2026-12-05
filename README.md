@@ -4,7 +4,7 @@ Echpochmak is a native desktop Git client for macOS and Linux. Explore the commi
 
 Already using Sourcetree or GitKraken? Open the same checkout and try staging a fix or reordering a branch. [Switching guide](https://echpochmak.dev/switching/)
 
-[Project page](https://echpochmak.dev/) · [Preview pricing](https://echpochmak.dev/#pricing) · [Download the preview](https://github.com/vibe-ports/echpochmak/releases/tag/v0.1.0-preview.1) · [Send feedback](https://github.com/vibe-ports/echpochmak/issues)
+[Project page](https://echpochmak.dev/) · [Preview pricing](https://echpochmak.dev/#pricing) · [Download Preview 2](https://github.com/vibe-ports/echpochmak/releases/tag/v0.1.0-preview.2) · [Send feedback](https://github.com/vibe-ports/echpochmak/issues)
 
 ## Install the preview
 
@@ -17,6 +17,12 @@ Install Git before opening Echpochmak.
 | Linux on ARM64 | `Echpochmak-aarch64.AppImage` | Make the file executable and open it. |
 
 The macOS preview uses an ad-hoc signature and has no Apple notarization. Each download has a matching SHA-256 checksum on the release page.
+
+Follow the platform guide to verify the checksum and open your first checkout. [macOS first launch](https://echpochmak.dev/switching/#mac-install) · [Linux first launch](https://echpochmak.dev/switching/#linux-install)
+
+## Draft a rebase with Codex
+
+Open an interactive rebase and select **Copy Plan for Codex**. Ask the Echpochmak skill to group fixups or reword a commit. Copy its JSON reply and select **Paste Proposal**. Review the changes before selecting **Apply Rebase**. Both desktop clients use this workflow with your existing Codex session. [Skill](skills/echpochmak-rebase/SKILL.md) · [Setup and example](https://echpochmak.dev/switching/#codex-rebase)
 
 ## Inside the app
 

@@ -2,16 +2,21 @@
 
 > Echpochmak is an independent, free native desktop Git client for macOS and Linux. It opens existing Git repositories and uses the system Git executable.
 
-The current preview is v0.1.0-preview.1. It is designed for people who like visual staging in Sourcetree and the commit graph in GitKraken. Both builds support searchable commit history, linked worktrees, staging, and drag-to-reorder interactive rebase.
+The current preview is v0.1.0-preview.2. It is designed for people who like visual staging in Sourcetree and the commit graph in GitKraken. Both builds support searchable commit history, linked worktrees, staging, and drag-to-reorder interactive rebase.
 
 ## Product and installation
 
+- [Install and run on macOS](https://echpochmak.dev/switching/#mac-install): Apple Silicon DMG, checksum, first launch, and Gatekeeper.
+- [Install and run on Linux](https://echpochmak.dev/switching/#linux-install): CPU selection, checksum, executable permission, and the FUSE fallback.
+
 - [Product overview](https://echpochmak.dev/): Native Git client, screenshot, and workflows.
 - [Downloads and requirements](https://echpochmak.dev/#platforms): The macOS DMG and ZIP require Apple Silicon and macOS 14 or later. The macOS preview is ad-hoc signed and unnotarized. Linux AppImages are available for x86-64 and ARM64. Both platforms require Git.
-- [Preview release](https://github.com/vibe-ports/echpochmak/releases/tag/v0.1.0-preview.1): Installers, SHA-256 checksums, and release notes.
+- [Preview release](https://github.com/vibe-ports/echpochmak/releases/tag/v0.1.0-preview.2): Installers, SHA-256 checksums, and release notes.
 - [Pricing](https://echpochmak.dev/#pricing): The desktop preview is free. Optional one-time contributions of 10, 25, or 50 GEL support development.
 
 ## Switching workflows
+
+- [Draft a rebase plan with Codex](https://echpochmak.dev/switching/#codex-rebase): Copy the open plan, use the Echpochmak skill to propose changes, paste the proposal, then review and apply it in the desktop app.
 
 - [Open an existing checkout](https://echpochmak.dev/switching/#open): Open the repository folder already used with Sourcetree or GitKraken.
 - [Stage part of a file](https://echpochmak.dev/switching/#sourcetree): The macOS client supports split and inline diffs, hunk staging, and line staging. The Linux preview stages whole files.

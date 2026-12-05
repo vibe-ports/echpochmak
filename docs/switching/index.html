@@ -6,16 +6,48 @@
   <meta name="description" content="Open an existing Git checkout in Echpochmak. A practical guide for Sourcetree and GitKraken users to staging, commit search, interactive rebase, and worktrees.">
   <title>Switching from Sourcetree or GitKraken · Echpochmak</title>
   <link rel="canonical" href="https://echpochmak.dev/switching/">
+  <link rel="icon" type="image/png" href="../icon.png">
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
   <header><div class="frame bar">
-    <a class="brand" href="../">Echpochmak</a>
+    <a class="brand" href="../"><img src="../icon.png" width="32" height="32" alt="">Echpochmak</a>
     <nav aria-label="Main"><a href="../#workflows">Workflows</a><a href="../#platforms">Downloads</a><a href="../#pricing">Pricing</a></nav>
   </div></header>
   <main class="frame guide">
     <h1>From Sourcetree or GitKraken to Echpochmak</h1>
     <p class="intro">Start with a repository you already know. Echpochmak uses your system Git and opens the same checkout, including its branches, remotes, staged changes, and working files.</p>
+    <p><a href="#mac-install">Install on macOS</a> · <a href="#linux-install">Install on Linux</a> · <a href="#codex-rebase">Use Codex for rebase</a></p>
+    <section id="mac-install"><h2>Install and run on macOS</h2>
+      <p>Use an Apple Silicon Mac with macOS 14 or later. Check your chip under <strong>Apple menu → About This Mac</strong>. Run <code>git --version</code> in Terminal. If macOS offers to install the Command Line Tools, complete the installation.</p>
+      <ol>
+        <li>Download the <a href="../#platforms">macOS DMG and its checksum</a> into Downloads.</li>
+        <li>Verify the download in Terminal. Continue when the result says <code>OK</code>.
+          <pre><code>cd ~/Downloads
+shasum -a 256 -c Echpochmak-macOS-arm64.dmg.sha256</code></pre></li>
+        <li>Quit any open copy of Echpochmak.</li>
+        <li>Open the DMG in Finder.</li>
+        <li>Drag Echpochmak to Applications. Choose <strong>Replace</strong> if you are updating an earlier preview.</li>
+        <li>Open Echpochmak from Applications.</li>
+        <li>Press <kbd>⌘O</kbd> and choose a Git repository.</li>
+      </ol>
+      <p>This preview is ad-hoc signed and has no Apple notarization. If macOS displays “Apple could not verify” and you trust this download, click <strong>Done</strong>. Open <strong>System Settings → Privacy &amp; Security</strong>. Find the Echpochmak entry and click <strong>Open Anyway</strong>. Confirm the next prompt. <a href="https://support.apple.com/en-us/102445">Apple’s first-launch instructions</a>.</p>
+    </section>
+    <section id="linux-install"><h2>Install and run on Linux</h2>
+      <p>Use a 64-bit Linux desktop with Git installed. Run <code>git --version</code> and <code>uname -m</code> in a terminal.</p>
+      <ol>
+        <li>Download the <a href="../#platforms">AppImage and its matching checksum</a> into Downloads. Choose Intel / AMD for <code>x86_64</code> or ARM64 for <code>aarch64</code>.</li>
+        <li>Verify the download. Continue when the result says <code>OK</code>.
+          <pre><code>cd ~/Downloads
+app="Echpochmak-$(uname -m).AppImage"
+sha256sum -c "$app.sha256"</code></pre></li>
+        <li>Allow execution and start Echpochmak in the same terminal.
+          <pre><code>chmod +x "$app"
+"./$app"</code></pre></li>
+        <li>Select <strong>Open…</strong> and choose a Git repository.</li>
+      </ol>
+      <p>If startup reports a FUSE or mount error, run <code>"./$app" --appimage-extract-and-run</code>. For an application-menu entry, use your desktop’s AppImage integration tool. The package includes its launcher and pastry icon. <a href="https://docs.appimage.org/user-guide/run-appimages.html">AppImage desktop integration</a>.</p>
+    </section>
     <section id="open"><h2>Open your existing repository</h2>
       <p>Install Git and the <a href="../#platforms">preview for your platform</a>. On macOS, press <kbd>⌘O</kbd>. On Linux, select <strong>Open…</strong>. Choose the repository folder you use in your other Git client. Select a familiar commit to see what changed.</p>
     </section>
@@ -34,6 +66,23 @@
       <p>To tidy a local topic branch on macOS, start with a clean worktree and a linear run of commits. Drag a commit in the <strong>Graph</strong> column onto another commit on the current branch. The drop opens an oldest-first rebase plan.</p>
       <p>Move a fixup directly below the commit it belongs with. Set the fixup’s action to <strong>Squash</strong>. Review the sequence and select <strong>Apply Rebase</strong> when you want Git to rewrite the branch. You can also open the plan from <strong>Interactive Rebase from Here…</strong> in a commit’s context menu.</p>
       <p>The Linux preview also supports dragging steps in the rebase plan. On either platform, search history by commit message, author, ref, or commit ID.</p>
+    </section>
+    <section id="codex-rebase"><h2>Draft a rebase plan with Codex</h2>
+      <p>Preview 2 adds <strong>Copy Plan for Codex</strong> and <strong>Paste Proposal</strong> on both platforms. Use your existing Codex sign-in. Echpochmak copies commit IDs, subjects, branch information, and draft messages to the clipboard. You choose what to send to Codex.</p>
+      <ol>
+        <li>Install the <a href="https://github.com/vibe-ports/echpochmak/blob/v0.1.0-preview.2/skills/echpochmak-rebase/SKILL.md">Echpochmak rebase skill</a> on the machine where you use Codex.
+          <pre><code>mkdir -p ~/.agents/skills/echpochmak-rebase
+curl -fL 'https://raw.githubusercontent.com/vibe-ports/echpochmak/v0.1.0-preview.2/skills/echpochmak-rebase/SKILL.md' -o ~/.agents/skills/echpochmak-rebase/SKILL.md</code></pre></li>
+        <li>Open a new Codex session.</li>
+        <li>Open an interactive rebase plan in Echpochmak.</li>
+        <li>Select <strong>Copy Plan for Codex</strong>.</li>
+        <li>Paste the plan into Codex with a request such as <em>“$echpochmak-rebase, group matching fixup! commits and keep unrelated commits in order.”</em></li>
+        <li>Copy the JSON object from the reply.</li>
+        <li>Select <strong>Paste Proposal</strong> in the same rebase editor.</li>
+        <li>Review the order, actions, and replacement messages.</li>
+        <li>Select <strong>Apply Rebase</strong> when you are ready to rewrite the branch.</li>
+      </ol>
+      <p>You can edit or cancel the proposal. Echpochmak checks the branch, tip, range, and commit IDs before loading it. Git can still encounter conflicts when it replays the commits.</p>
     </section>
     <section id="worktrees"><h2>Keep a second branch open</h2>
       <p>On macOS, choose <strong>Actions → Add Worktree</strong> and pick a branch and folder. Double-click the new worktree in the sidebar. Its terminal opens in that checkout, so you can test the second branch while keeping unfinished edits in the first. The Linux preview also opens linked worktrees.</p>

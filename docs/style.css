@@ -32,6 +32,8 @@ kbd{font-family:ui-monospace,monospace;font-size:.95em}
 .guide section p,.guide ol{margin-top:.8rem}
 .guide ol{padding-left:1.45rem}
 .guide li+li{margin-top:.4rem}
+.guide pre{padding:.75rem 1rem;border-radius:.32rem;background:#183437;color:#f1faf6;overflow-x:auto;font-size:.88rem}
+.brand{display:inline-flex;align-items:center;gap:.45rem}
 figure{border-radius:.7rem;overflow:hidden;background:#1e2026;border:1px solid #293943;box-shadow:0 1.4rem 2.8rem -1.6rem #26494a70}
 figcaption{padding:.75rem 1rem;gap:1rem;background:#25343b;color:#ecf6f7}
 figcaption span+span{font-size:.77rem;color:#c3d0d4}
