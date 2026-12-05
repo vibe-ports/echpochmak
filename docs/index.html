@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Echpochmak is a native desktop Git client for exploring branches, reviewing changes and planning interactive rebases.">
+  <title>Echpochmak · Native Git client</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><div class="frame bar">
+    <a class="brand" href="#top">Echpochmak</a>
+    <nav aria-label="Main"><a href="#workflows">Workflows</a><a href="#platforms">Platforms</a></nav>
+  </div></header>
+  <main id="top">
+    <section class="frame hero" aria-labelledby="headline">
+      <div>
+        <p class="eyebrow">Native Git desktop client</p>
+        <h1 id="headline">Find your place in the graph.</h1>
+        <p class="intro">Follow a branch through a merge, inspect what changed, and drag commits into the order you want.</p>
+        <a class="button" href="#platforms">Explore the preview</a>
+      </div>
+      <figure>
+        <figcaption><span>tidebook</span><span>Commit history · macOS</span></figcaption>
+        <div class="shot"><img src="history.png" width="1404" height="1114" alt="Native commit graph showing the charts branch merging into main and a separate field-notes branch."></div>
+      </figure>
+    </section>
+    <section class="frame workflows" id="workflows"><h2>Inside the macOS workspace</h2>
+      <dl>
+        <div><dt>Interactive rebase</dt><dd>Drag a commit to start a plan. Reorder, reword, squash, or drop steps, then review the sequence before applying it.</dd></div>
+        <div><dt>Diff and staging</dt><dd>Open a changed file in split or inline view. Stage a whole hunk or just the lines that belong in your next commit.</dd></div>
+        <div><dt>Search and worktrees</dt><dd>Find a commit by message, author, ref, or ID. Open a linked worktree to switch tasks while keeping your current changes in place.</dd></div>
+      </dl>
+    </section>
+    <section id="platforms" class="platforms"><div class="frame">
+      <h2>Choose your platform</h2>
+      <div class="platform-grid">
+        <article><h3>macOS</h3><p>SwiftUI and AppKit, with a worktree terminal and a shared Git backend. This preview runs on Apple Silicon with macOS 14 or later and Git. The app is ad-hoc signed. This build has no Apple notarization.</p>
+          <p><a href="https://github.com/vibe-ports/echpochmak/releases/download/v0.1.0-preview.1/Echpochmak-macOS-arm64.dmg" download>Download the macOS DMG</a> · <a href="https://github.com/vibe-ports/echpochmak/releases/download/v0.1.0-preview.1/Echpochmak-macOS-arm64.dmg.sha256" download aria-label="macOS DMG SHA-256 checksum">Checksum</a></p>
+          <p><a href="https://github.com/vibe-ports/echpochmak/releases/download/v0.1.0-preview.1/Echpochmak-macOS-arm64.zip" download>ZIP archive</a> · <a href="https://github.com/vibe-ports/echpochmak/releases/download/v0.1.0-preview.1/Echpochmak-macOS-arm64.zip.sha256" download aria-label="macOS ZIP SHA-256 checksum">Checksum</a></p>
+        </article>
+        <article><h3>Linux</h3><p>The GTK 4 preview includes commit history, staging, worktrees, and drag-to-reorder rebase plans. It uses your system Git.</p>
+          <p><a href="https://github.com/vibe-ports/echpochmak/releases/download/v0.1.0-preview.1/Echpochmak-x86_64.AppImage" download>Intel / AMD AppImage</a> · <a href="https://github.com/vibe-ports/echpochmak/releases/download/v0.1.0-preview.1/Echpochmak-x86_64.AppImage.sha256" download aria-label="Intel and AMD AppImage SHA-256 checksum">Checksum</a></p>
+          <p><a href="https://github.com/vibe-ports/echpochmak/releases/download/v0.1.0-preview.1/Echpochmak-aarch64.AppImage" download>ARM64 AppImage</a> · <a href="https://github.com/vibe-ports/echpochmak/releases/download/v0.1.0-preview.1/Echpochmak-aarch64.AppImage.sha256" download aria-label="ARM64 AppImage SHA-256 checksum">Checksum</a></p>
+        </article>
+      </div>
+    </div></section>
+  </main>
+  <footer class="frame">Echpochmak<nav aria-label="Project links"><a href="https://github.com/vibe-ports/echpochmak/issues">Report an issue</a></nav></footer>
+</body>
+</html>

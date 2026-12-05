@@ -1,0 +1,27 @@
+# Echpochmak
+
+Echpochmak is a native desktop Git client for macOS and Linux. Explore the commit graph, open linked worktrees, and drag commits into a rebase plan you can review before applying it.
+
+[Project page](https://vibe-ports.github.io/echpochmak/) · [Download the preview](https://github.com/vibe-ports/echpochmak/releases/tag/v0.1.0-preview.1) · [Send feedback](https://github.com/vibe-ports/echpochmak/issues)
+
+## Install the preview
+
+Install Git before opening Echpochmak.
+
+| Platform | Download | Installation |
+| --- | --- | --- |
+| macOS 14 or later on Apple Silicon | `Echpochmak-macOS-arm64.dmg` | Open the image and drag Echpochmak to Applications. A ZIP of the same app is also available. |
+| Linux on Intel or AMD (64-bit) | `Echpochmak-x86_64.AppImage` | Make the file executable and open it. |
+| Linux on ARM64 | `Echpochmak-aarch64.AppImage` | Make the file executable and open it. |
+
+The macOS preview uses an ad-hoc signature and has no Apple notarization. Each download has a matching SHA-256 checksum on the release page.
+
+## Inside the app
+
+The macOS workspace uses SwiftUI, AppKit, and SwiftTerm. It includes a searchable commit graph, interactive rebase, worktrees, a repository terminal, and split and inline diffs with hunk and line staging.
+
+The GTK 4 Linux preview includes commit history, staging, linked worktrees, and a reorderable rebase plan. Both apps use a Go helper and your system Git.
+
+## Feedback
+
+For a bug report, include your operating system, CPU architecture, preview version, and steps to reproduce it. [Open a GitHub issue](https://github.com/vibe-ports/echpochmak/issues/new).
