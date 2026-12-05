@@ -34,6 +34,11 @@ dd,.platform-grid p{max-width:62ch}
 .platforms{background:#183437;color:#f1faf6;padding:3.75rem 0}
 .platform-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;margin-top:2rem}
 .platform-grid p{color:#d7e6e1;margin-top:.4rem}
+.pricing{padding-block:3.75rem;border-bottom:1px solid var(--line)}
+.pricing .platform-grid p{color:var(--muted)}
+.pricing .price{font:500 clamp(1.7rem,3vw,2.4rem)/1.2 "Iowan Old Style",Georgia,serif;color:var(--ink);margin:.5rem 0}
+.pricing .checkout-status{margin-top:1rem;font-size:.95rem}
+@media(max-width:440px){header .bar{flex-wrap:wrap;justify-content:flex-start;padding-block:.65rem;column-gap:1.2rem}header nav{flex-wrap:wrap;gap:.8rem}}
 footer{padding:1.75rem 0;color:var(--muted)}
 footer nav{justify-content:flex-start;flex-wrap:wrap;gap:.5rem 1.4rem;margin-top:.7rem}
 :focus-visible{outline:3px solid #be722e;outline-offset:4px}

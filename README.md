@@ -2,7 +2,7 @@
 
 Echpochmak is a native desktop Git client for macOS and Linux. Explore the commit graph, open linked worktrees, and drag commits into a rebase plan you can review before applying it.
 
-[Project page](https://vibe-ports.github.io/echpochmak/) · [Download the preview](https://github.com/vibe-ports/echpochmak/releases/tag/v0.1.0-preview.1) · [Send feedback](https://github.com/vibe-ports/echpochmak/issues)
+[Project page](https://echpochmak.dev/) · [Preview pricing](https://echpochmak.dev/#pricing) · [Download the preview](https://github.com/vibe-ports/echpochmak/releases/tag/v0.1.0-preview.1) · [Send feedback](https://github.com/vibe-ports/echpochmak/issues)
 
 ## Install the preview
 
