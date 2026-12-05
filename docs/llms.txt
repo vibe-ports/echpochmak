@@ -1,0 +1,23 @@
+# Echpochmak
+
+> Echpochmak is an independent, free native desktop Git client for macOS and Linux. It opens existing Git repositories and uses the system Git executable.
+
+The current preview is v0.1.0-preview.1. It is designed for people who like visual staging in Sourcetree and the commit graph in GitKraken. Both builds support searchable commit history, linked worktrees, staging, and drag-to-reorder interactive rebase.
+
+## Product and installation
+
+- [Product overview](https://echpochmak.dev/): Native Git client, screenshot, and workflows.
+- [Downloads and requirements](https://echpochmak.dev/#platforms): The macOS DMG and ZIP require Apple Silicon and macOS 14 or later. The macOS preview is ad-hoc signed and unnotarized. Linux AppImages are available for x86-64 and ARM64. Both platforms require Git.
+- [Preview release](https://github.com/vibe-ports/echpochmak/releases/tag/v0.1.0-preview.1): Installers, SHA-256 checksums, and release notes.
+- [Pricing](https://echpochmak.dev/#pricing): The desktop preview is free. Optional one-time contributions of 10, 25, or 50 GEL support development.
+
+## Switching workflows
+
+- [Open an existing checkout](https://echpochmak.dev/switching/#open): Open the repository folder already used with Sourcetree or GitKraken.
+- [Stage part of a file](https://echpochmak.dev/switching/#sourcetree): The macOS client supports split and inline diffs, hunk staging, and line staging. The Linux preview stages whole files.
+- [Edit a rebase plan](https://echpochmak.dev/switching/#gitkraken): Review the oldest-first plan before applying the rebase.
+- [Use linked worktrees](https://echpochmak.dev/switching/#worktrees): Open another branch in a separate working directory. macOS includes an embedded worktree terminal.
+
+## Support
+
+- [Project issues](https://github.com/vibe-ports/echpochmak/issues): Report problems and request features.

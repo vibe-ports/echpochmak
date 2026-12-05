@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Open an existing Git checkout in Echpochmak. A practical guide for Sourcetree and GitKraken users to staging, commit search, interactive rebase, and worktrees.">
+  <title>Switching from Sourcetree or GitKraken · Echpochmak</title>
+  <link rel="canonical" href="https://echpochmak.dev/switching/">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header><div class="frame bar">
+    <a class="brand" href="../">Echpochmak</a>
+    <nav aria-label="Main"><a href="../#workflows">Workflows</a><a href="../#platforms">Downloads</a><a href="../#pricing">Pricing</a></nav>
+  </div></header>
+  <main class="frame guide">
+    <h1>From Sourcetree or GitKraken to Echpochmak</h1>
+    <p class="intro">Start with a repository you already know. Echpochmak uses your system Git and opens the same checkout, including its branches, remotes, staged changes, and working files.</p>
+    <section id="open"><h2>Open your existing repository</h2>
+      <p>Install Git and the <a href="../#platforms">preview for your platform</a>. On macOS, press <kbd>⌘O</kbd>. On Linux, select <strong>Open…</strong>. Choose the repository folder you use in your other Git client. Select a familiar commit to see what changed.</p>
+    </section>
+    <section id="sourcetree"><h2>Coming from Sourcetree’s staging view?</h2>
+      <p>Suppose you fixed a bug and added a debug print in the same file. On macOS, you can commit the fix and leave the print in your working copy.</p>
+      <ol>
+        <li>Select the <strong>WIP</strong> row at the top of the graph.</li>
+        <li>Open the file under <strong>Unstaged Files</strong>.</li>
+        <li>Select the changed lines for the fix.</li>
+        <li>Choose <strong>Stage Selected Lines</strong>.</li>
+        <li>Review the staged diff before choosing <strong>Commit Staged Changes</strong>.</li>
+      </ol>
+      <p>On Linux, open the changed file to review its diff. Use the <strong>+</strong> next to the file to stage it as a whole.</p>
+    </section>
+    <section id="gitkraken"><h2>Coming from GitKraken’s commit graph?</h2>
+      <p>To tidy a local topic branch on macOS, start with a clean worktree and a linear run of commits. Drag a commit in the <strong>Graph</strong> column onto another commit on the current branch. The drop opens an oldest-first rebase plan.</p>
+      <p>Move a fixup directly below the commit it belongs with. Set the fixup’s action to <strong>Squash</strong>. Review the sequence and select <strong>Apply Rebase</strong> when you want Git to rewrite the branch. You can also open the plan from <strong>Interactive Rebase from Here…</strong> in a commit’s context menu.</p>
+      <p>The Linux preview also supports dragging steps in the rebase plan. On either platform, search history by commit message, author, ref, or commit ID.</p>
+    </section>
+    <section id="worktrees"><h2>Keep a second branch open</h2>
+      <p>On macOS, choose <strong>Actions → Add Worktree</strong> and pick a branch and folder. Double-click the new worktree in the sidebar. Its terminal opens in that checkout, so you can test the second branch while keeping unfinished edits in the first. The Linux preview also opens linked worktrees.</p>
+    </section>
+    <section id="platforms"><h2>Which preview fits my machine?</h2>
+      <p><strong>macOS 14 or later on Apple Silicon.</strong> The SwiftUI and AppKit client includes split and inline diffs, line and hunk staging, graph search, and a worktree terminal. The preview uses an ad-hoc signature and ships without Apple notarization.</p>
+      <p><strong>Linux on x86-64 or ARM64.</strong> The GTK 4 AppImage includes searchable history, file-level staging, linked worktrees, and interactive rebase.</p>
+      <p>Echpochmak is an independent Git client. GitKraken team workspaces, Live Team View, and Cloud Patches are outside this preview.</p>
+      <a class="button" href="../#platforms">Choose a download</a>
+    </section>
+  </main>
+  <footer class="frame"><nav aria-label="Project links"><a href="../#pricing">Pricing</a><a href="../llms.txt">Product facts (plain text)</a></nav></footer>
+</body>
+</html>

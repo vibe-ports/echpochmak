@@ -21,6 +21,17 @@ h2{font-size:clamp(2.15rem,4.2vw,3.8rem)}
 .intro{font-size:1.18rem;max-width:37ch;color:var(--muted)}
 .button{display:inline-block;background:var(--ink);color:white;padding:.72rem 1.2rem;border-radius:.32rem;font-weight:650;margin-top:1.5rem;text-decoration:none}
 .button:hover{background:#265055}
+.hero-actions{display:flex;align-items:baseline;flex-wrap:wrap;gap:.8rem 1.25rem}
+.release{margin-top:1rem}
+kbd{font-family:ui-monospace,monospace;font-size:.95em}
+.guide{max-width:51rem;padding-block:clamp(2.5rem,5vw,5rem)}
+.guide h1{max-width:20ch;font-size:clamp(2.7rem,5vw,4.4rem)}
+.guide h2{font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.15;letter-spacing:-.035em}
+.guide .intro{max-width:58ch}
+.guide section{border-top:1px solid var(--line);margin-top:2rem;padding-top:1.5rem}
+.guide section p,.guide ol{margin-top:.8rem}
+.guide ol{padding-left:1.45rem}
+.guide li+li{margin-top:.4rem}
 figure{border-radius:.7rem;overflow:hidden;background:#1e2026;border:1px solid #293943;box-shadow:0 1.4rem 2.8rem -1.6rem #26494a70}
 figcaption{padding:.75rem 1rem;gap:1rem;background:#25343b;color:#ecf6f7}
 figcaption span+span{font-size:.77rem;color:#c3d0d4}
