@@ -79,12 +79,16 @@ sha256sum -c "$app.sha256"</code></pre></li>
         <li>Close File History to return to the original diff.</li>
       </ol>
     </section>
+    <section id="avatars"><h2>Show author photos</h2>
+      <p>Choose <strong>Repository → Online Author Avatars</strong> on macOS or Linux. Photos appear in commit history and details. On macOS they also appear beside file revisions, groups of lines in Blame, and contributors in pull requests, issues, and comments.</p>
+      <p>The switch starts off. Turning it on lets Echpochmak request GitHub photos by user ID or commit author email for GitHub checkouts. For other checkouts, Gravatar receives a SHA-256 hash of the email. Hosted views use the avatar supplied by GitHub or GitLab. Previously loaded photos can appear offline. An author without a photo keeps their initials or graph identicon.</p>
+    </section>
     <section id="codex-rebase"><h2>Draft a rebase plan with Codex</h2>
       <p>Both platforms include <strong>Copy Plan for Codex</strong> and <strong>Paste Proposal</strong>. Use your existing Codex sign-in. Echpochmak copies commit IDs, subjects, branch information, and draft messages to the clipboard. You choose what to send to Codex.</p>
       <ol>
-        <li>Install the <a href="https://github.com/vibe-ports/echpochmak/blob/v0.1.0-preview.3/skills/echpochmak-rebase/SKILL.md">Echpochmak rebase skill</a> on the machine where you use Codex.
+        <li>Install the <a href="https://github.com/vibe-ports/echpochmak/blob/v0.1.0-preview.4/skills/echpochmak-rebase/SKILL.md">Echpochmak rebase skill</a> on the machine where you use Codex.
           <pre><code>mkdir -p ~/.agents/skills/echpochmak-rebase
-curl -fL 'https://raw.githubusercontent.com/vibe-ports/echpochmak/v0.1.0-preview.3/skills/echpochmak-rebase/SKILL.md' -o ~/.agents/skills/echpochmak-rebase/SKILL.md</code></pre></li>
+curl -fL 'https://raw.githubusercontent.com/vibe-ports/echpochmak/v0.1.0-preview.4/skills/echpochmak-rebase/SKILL.md' -o ~/.agents/skills/echpochmak-rebase/SKILL.md</code></pre></li>
         <li>Open a new Codex session.</li>
         <li>Open an interactive rebase plan in Echpochmak.</li>
         <li>Select <strong>Copy Plan for Codex</strong>.</li>

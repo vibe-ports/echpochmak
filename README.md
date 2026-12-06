@@ -4,7 +4,7 @@ Echpochmak is a native desktop Git client for macOS and Linux. Explore the commi
 
 Already using Sourcetree or GitKraken? Open the same checkout and try staging a fix or reordering a branch. [Switching guide](https://echpochmak.dev/switching/)
 
-[Project page](https://echpochmak.dev/) · [Preview pricing](https://echpochmak.dev/#pricing) · [Download Preview 3](https://github.com/vibe-ports/echpochmak/releases/tag/v0.1.0-preview.3) · [Send feedback](https://github.com/vibe-ports/echpochmak/issues)
+[Project page](https://echpochmak.dev/) · [Preview pricing](https://echpochmak.dev/#pricing) · [Download Preview 4](https://github.com/vibe-ports/echpochmak/releases/tag/v0.1.0-preview.4) · [Send feedback](https://github.com/vibe-ports/echpochmak/issues)
 
 ## Install the preview
 
@@ -25,6 +25,8 @@ Follow the platform guide to verify the checksum and open your first checkout. [
 Open an interactive rebase and select **Copy Plan for Codex**. Ask the Echpochmak skill to group fixups or reword a commit. Copy its JSON reply and select **Paste Proposal**. Review the changes before selecting **Apply Rebase**. Both desktop clients use this workflow with your existing Codex session. [Skill](skills/echpochmak-rebase/SKILL.md) · [Setup and example](https://echpochmak.dev/switching/#codex-rebase)
 
 ## Inside the app
+
+Choose **Repository → Online Author Avatars** to enable author photos in history and commit details. The macOS viewer also shows them in file history, Blame, and hosted collaboration views. [Avatar sources and preferences](https://echpochmak.dev/switching/#avatars)
 
 Save a file or switch branches in a terminal. The open workspace updates automatically on macOS and Linux. For a manual reread, use **Repository → Refresh**. Use **Fetch** to check a remote.
 
