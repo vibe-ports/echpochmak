@@ -4,7 +4,7 @@ Echpochmak is a native desktop Git client for macOS and Linux. Explore the commi
 
 Already using Sourcetree or GitKraken? Open the same checkout and try staging a fix or reordering a branch. [Switching guide](https://echpochmak.dev/switching/)
 
-[Project page](https://echpochmak.dev/) · [Preview pricing](https://echpochmak.dev/#pricing) · [Download Preview 2](https://github.com/vibe-ports/echpochmak/releases/tag/v0.1.0-preview.2) · [Send feedback](https://github.com/vibe-ports/echpochmak/issues)
+[Project page](https://echpochmak.dev/) · [Preview pricing](https://echpochmak.dev/#pricing) · [Download Preview 3](https://github.com/vibe-ports/echpochmak/releases/tag/v0.1.0-preview.3) · [Send feedback](https://github.com/vibe-ports/echpochmak/issues)
 
 ## Install the preview
 
@@ -25,6 +25,10 @@ Follow the platform guide to verify the checksum and open your first checkout. [
 Open an interactive rebase and select **Copy Plan for Codex**. Ask the Echpochmak skill to group fixups or reword a commit. Copy its JSON reply and select **Paste Proposal**. Review the changes before selecting **Apply Rebase**. Both desktop clients use this workflow with your existing Codex session. [Skill](skills/echpochmak-rebase/SKILL.md) · [Setup and example](https://echpochmak.dev/switching/#codex-rebase)
 
 ## Inside the app
+
+Save a file or switch branches in a terminal. The open workspace updates automatically on macOS and Linux. For a manual reread, use **Repository → Refresh**. Use **Fetch** to check a remote.
+
+On macOS, open a changed file and choose **Blame**. Select an earlier revision to see the source at that point, or double-click the attribution beside a line to jump to its origin. [File history and blame guide](https://echpochmak.dev/switching/#blame)
 
 The macOS workspace uses SwiftUI, AppKit, and SwiftTerm. It includes a searchable commit graph, interactive rebase, worktrees, a repository terminal, and split and inline diffs with hunk and line staging.
 

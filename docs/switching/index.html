@@ -50,6 +50,7 @@ sha256sum -c "$app.sha256"</code></pre></li>
     </section>
     <section id="open"><h2>Open your existing repository</h2>
       <p>Install Git and the <a href="../#platforms">preview for your platform</a>. On macOS, press <kbd>⌘O</kbd>. On Linux, select <strong>Open…</strong>. Choose the repository folder you use in your other Git client. Select a familiar commit to see what changed.</p>
+      <p>Keep Echpochmak open and save a tracked file in your editor. The edit appears under unstaged changes automatically on macOS and Linux. Commits and branch switches made in a terminal also update the graph. Use <strong>Repository → Refresh</strong> for a manual reread (<kbd>⌘R</kbd> on macOS, <kbd>Ctrl+R</kbd> on Linux). Use <strong>Fetch</strong> to check a remote.</p>
     </section>
     <section id="sourcetree"><h2>Coming from Sourcetree’s staging view?</h2>
       <p>Suppose you fixed a bug and added a debug print in the same file. On macOS, you can commit the fix and leave the print in your working copy.</p>
@@ -67,12 +68,23 @@ sha256sum -c "$app.sha256"</code></pre></li>
       <p>Move a fixup directly below the commit it belongs with. Set the fixup’s action to <strong>Squash</strong>. Review the sequence and select <strong>Apply Rebase</strong> when you want Git to rewrite the branch. You can also open the plan from <strong>Interactive Rebase from Here…</strong> in a commit’s context menu.</p>
       <p>The Linux preview also supports dragging steps in the rebase plan. On either platform, search history by commit message, author, ref, or commit ID.</p>
     </section>
-    <section id="codex-rebase"><h2>Draft a rebase plan with Codex</h2>
-      <p>Preview 2 adds <strong>Copy Plan for Codex</strong> and <strong>Paste Proposal</strong> on both platforms. Use your existing Codex sign-in. Echpochmak copies commit IDs, subjects, branch information, and draft messages to the clipboard. You choose what to send to Codex.</p>
+    <section id="blame"><h2>Find who changed a line on macOS</h2>
       <ol>
-        <li>Install the <a href="https://github.com/vibe-ports/echpochmak/blob/v0.1.0-preview.2/skills/echpochmak-rebase/SKILL.md">Echpochmak rebase skill</a> on the machine where you use Codex.
+        <li>Select a commit in the graph.</li>
+        <li>Open a changed file in the commit inspector.</li>
+        <li>Choose <strong>Blame</strong> to see the originating commit beside each group of lines.</li>
+        <li>Select an older revision in the left sidebar to read its source and attribution.</li>
+        <li>Double-click a line’s attribution to jump to its originating revision.</li>
+        <li>Choose <strong>Diff View</strong> to compare the selected revision with its parent.</li>
+        <li>Close File History to return to the original diff.</li>
+      </ol>
+    </section>
+    <section id="codex-rebase"><h2>Draft a rebase plan with Codex</h2>
+      <p>Both platforms include <strong>Copy Plan for Codex</strong> and <strong>Paste Proposal</strong>. Use your existing Codex sign-in. Echpochmak copies commit IDs, subjects, branch information, and draft messages to the clipboard. You choose what to send to Codex.</p>
+      <ol>
+        <li>Install the <a href="https://github.com/vibe-ports/echpochmak/blob/v0.1.0-preview.3/skills/echpochmak-rebase/SKILL.md">Echpochmak rebase skill</a> on the machine where you use Codex.
           <pre><code>mkdir -p ~/.agents/skills/echpochmak-rebase
-curl -fL 'https://raw.githubusercontent.com/vibe-ports/echpochmak/v0.1.0-preview.2/skills/echpochmak-rebase/SKILL.md' -o ~/.agents/skills/echpochmak-rebase/SKILL.md</code></pre></li>
+curl -fL 'https://raw.githubusercontent.com/vibe-ports/echpochmak/v0.1.0-preview.3/skills/echpochmak-rebase/SKILL.md' -o ~/.agents/skills/echpochmak-rebase/SKILL.md</code></pre></li>
         <li>Open a new Codex session.</li>
         <li>Open an interactive rebase plan in Echpochmak.</li>
         <li>Select <strong>Copy Plan for Codex</strong>.</li>
