@@ -1,0 +1,8 @@
+name = "echpochmak"
+compatibility_date = "2026-12-05"
+pages_build_output_dir = "./docs"
+
+[[d1_databases]]
+binding = "CLICKS"
+database_name = "echpochmak-clicks"
+database_id = "434a7499-39d9-4c21-a037-6721072a99bb"

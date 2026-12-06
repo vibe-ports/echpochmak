@@ -45,6 +45,22 @@ For a bug report, include your operating system, CPU architecture, preview versi
 The production site uses Cloudflare Pages Direct Upload. GitHub Releases hosts the installers and checksums.
 
 1. Sign in to Wrangler with access to the `echpochmak` Pages project.
-2. Update the published site files in `docs/`.
+2. Update the site files in `docs/`, including `preview.json` when the release tag changes.
 3. Run `wrangler pages deploy docs --project-name=echpochmak --branch=main` from the repository root.
 4. Check the pricing and download links at [echpochmak.dev](https://echpochmak.dev/).
+
+## Read download statistics
+
+Sign in to Wrangler with D1 read access and to GitHub CLI with repository traffic access. From the repository root, run `python3 analytics/report.py`. The report reads the counters without requesting installers.
+
+The website counts trusted browser activations of **Download the free preview**, the GitHub release link and each installer link. **Any installer** counts a browser once per preview across file formats. Each browser stores first-use flags locally and sends only the event name, preview tag and first/repeat status. The report lists clicks with blocked storage separately. Clearing storage, changing browsers or devices, and automation can affect the estimate. Privacy preferences and blocked requests can reduce coverage.
+
+Daily aggregates are private in the Cloudflare D1 database `echpochmak-clicks`. For daily totals, open its console and run the query below. Dates use UTC. Deployment URLs use a separate test scope.
+
+```sql
+SELECT day, preview, action, clicks, first_browsers, unknown_clicks
+FROM download_clicks WHERE scope = 'production'
+ORDER BY day DESC, preview, action;
+```
+
+GitHub provides lifetime asset download counts, recent repository traffic and up to ten popular paths. An installer request can come from a person, a retry or a release check. The website and GitHub can both observe the same download. [GitHub traffic](https://github.com/vibe-ports/echpochmak/graphs/traffic)

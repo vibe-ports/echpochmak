@@ -9,6 +9,7 @@
   <link rel="icon" type="image/png" href="icon.png">
   <link rel="alternate" type="text/plain" href="llms.txt" title="Echpochmak product facts">
   <link rel="stylesheet" href="style.css">
+  <script defer src="/clicks.js" data-preview="v0.1.0-preview.4"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -48,7 +49,7 @@
         <p class="eyebrow">Native Git client for macOS and Linux</p>
         <h1 id="headline">Work from your commit graph.</h1>
         <p class="intro">Like staging changes in Sourcetree or following a branch in GitKraken? Open that same Git repository in Echpochmak. Inspect a diff, stage your edits, and drag commits into a rebase plan.</p>
-        <div class="hero-actions"><a class="button" href="#platforms">Download the free preview</a>
+        <div class="hero-actions"><a data-download-event="preview-button" class="button" href="#platforms">Download the free preview</a>
           <a href="switching/">Coming from Sourcetree or GitKraken?</a></div>
       </div>
       <figure>
@@ -66,19 +67,20 @@
     </section>
     <section id="platforms" class="platforms"><div class="frame">
       <h2>Download Echpochmak</h2>
-      <p class="release">Preview <a href="https://github.com/vibe-ports/echpochmak/releases/tag/v0.1.0-preview.4">v0.1.0-preview.4</a> · Requires Git</p>
+      <p class="release">Preview <a data-download-event="github-release" href="https://github.com/vibe-ports/echpochmak/releases/tag/v0.1.0-preview.4">v0.1.0-preview.4</a> · Requires Git</p>
       <div class="platform-grid">
         <article><h3>macOS</h3><p>SwiftUI and AppKit, with a worktree terminal and a shared Git backend. This preview runs on Apple Silicon with macOS 14 or later and Git. The app is ad-hoc signed. This build has no Apple notarization.</p>
-          <p><a href="https://github.com/vibe-ports/echpochmak/releases/download/v0.1.0-preview.4/Echpochmak-macOS-arm64.dmg" download>Download the macOS DMG</a> · <a href="https://github.com/vibe-ports/echpochmak/releases/download/v0.1.0-preview.4/Echpochmak-macOS-arm64.dmg.sha256" download aria-label="macOS DMG SHA-256 checksum">Checksum</a></p>
-          <p><a href="https://github.com/vibe-ports/echpochmak/releases/download/v0.1.0-preview.4/Echpochmak-macOS-arm64.zip" download>ZIP archive</a> · <a href="https://github.com/vibe-ports/echpochmak/releases/download/v0.1.0-preview.4/Echpochmak-macOS-arm64.zip.sha256" download aria-label="macOS ZIP SHA-256 checksum">Checksum</a></p>
+          <p><a data-download-event="mac-dmg" href="https://github.com/vibe-ports/echpochmak/releases/download/v0.1.0-preview.4/Echpochmak-macOS-arm64.dmg" download>Download the macOS DMG</a> · <a href="https://github.com/vibe-ports/echpochmak/releases/download/v0.1.0-preview.4/Echpochmak-macOS-arm64.dmg.sha256" download aria-label="macOS DMG SHA-256 checksum">Checksum</a></p>
+          <p><a data-download-event="mac-zip" href="https://github.com/vibe-ports/echpochmak/releases/download/v0.1.0-preview.4/Echpochmak-macOS-arm64.zip" download>ZIP archive</a> · <a href="https://github.com/vibe-ports/echpochmak/releases/download/v0.1.0-preview.4/Echpochmak-macOS-arm64.zip.sha256" download aria-label="macOS ZIP SHA-256 checksum">Checksum</a></p>
           <p><a href="switching/#mac-install">Install and open on macOS</a></p>
         </article>
         <article><h3>Linux</h3><p>The native GTK 4 preview includes searchable history, file-level staging, linked worktrees, and drag-to-reorder rebase plans. Choose the AppImage for your CPU.</p>
-          <p><a href="https://github.com/vibe-ports/echpochmak/releases/download/v0.1.0-preview.4/Echpochmak-x86_64.AppImage" download>Intel / AMD AppImage</a> · <a href="https://github.com/vibe-ports/echpochmak/releases/download/v0.1.0-preview.4/Echpochmak-x86_64.AppImage.sha256" download aria-label="Intel and AMD AppImage SHA-256 checksum">Checksum</a></p>
-          <p><a href="https://github.com/vibe-ports/echpochmak/releases/download/v0.1.0-preview.4/Echpochmak-aarch64.AppImage" download>ARM64 AppImage</a> · <a href="https://github.com/vibe-ports/echpochmak/releases/download/v0.1.0-preview.4/Echpochmak-aarch64.AppImage.sha256" download aria-label="ARM64 AppImage SHA-256 checksum">Checksum</a></p>
+          <p><a data-download-event="linux-x86_64" href="https://github.com/vibe-ports/echpochmak/releases/download/v0.1.0-preview.4/Echpochmak-x86_64.AppImage" download>Intel / AMD AppImage</a> · <a href="https://github.com/vibe-ports/echpochmak/releases/download/v0.1.0-preview.4/Echpochmak-x86_64.AppImage.sha256" download aria-label="Intel and AMD AppImage SHA-256 checksum">Checksum</a></p>
+          <p><a data-download-event="linux-arm64" href="https://github.com/vibe-ports/echpochmak/releases/download/v0.1.0-preview.4/Echpochmak-aarch64.AppImage" download>ARM64 AppImage</a> · <a href="https://github.com/vibe-ports/echpochmak/releases/download/v0.1.0-preview.4/Echpochmak-aarch64.AppImage.sha256" download aria-label="ARM64 AppImage SHA-256 checksum">Checksum</a></p>
           <p><a href="switching/#linux-install">Install and run on Linux</a></p>
         </article>
       </div>
+      <details class="release"><summary>About download statistics</summary><p>We count clicks on the preview button, the GitHub release link and each installer. Your browser remembers which links you used for this preview. It sends a first or repeat flag. The counters store daily totals without cookies, IP addresses or browser IDs. Enable Do Not Track or Global Privacy Control to opt out.</p></details>
       <p class="release"><a href="switching/#codex-rebase">Use Codex to draft a rebase plan</a></p>
     </div></section>
     <section id="pricing" class="frame pricing" aria-labelledby="pricing-title">
